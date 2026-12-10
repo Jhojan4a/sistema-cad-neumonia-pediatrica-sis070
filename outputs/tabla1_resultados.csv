@@ -1,0 +1,4 @@
+Modelo,Accuracy,Sensibilidad (Recall),Especificidad,Precision,F1-Score,AUC-ROC,VRAM Pico (GB),Latencia (ms/img)
+Modelo Base (CNN desde cero),0.8189,0.7769,0.8889,0.921,0.8428,0.8993,0.23,34.31
+DenseNet-121 (Propuesto),0.9071,0.9487,0.8376,0.9069,0.9273,0.9618,0.16,34.39
+ResNet-50 (Alternativa),0.9006,0.9077,0.8889,0.9316,0.9195,0.9506,0.27,36.08

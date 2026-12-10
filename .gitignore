@@ -1,0 +1,23 @@
+﻿# Entornos virtuales y caché de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset pesado de imágenes (el código indica cómo descargarlo)
+data/
+
+# Pesos pesados de modelos entrenados (evita bloqueo por límite de 100 MB de GitHub)
+models/*.pth
+models/*.pt
+models/*.keras
+models/*.h5
+
+# Jupyter Notebooks y variables de entorno
+.ipynb_checkpoints/
+.env
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
